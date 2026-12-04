@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/ai4i.zip
+data/raw/ai4i2020.csv
+hackathon_runs/
